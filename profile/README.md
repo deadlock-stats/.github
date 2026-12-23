@@ -1,9 +1,8 @@
-## Know who you are up against, and what to buy against them.
+## Get better at Deadlock. No ads, no account, no tracking.
 
-**Deadlock Stats** is a free, open source companion app for Deadlock on Windows and Linux.
+See who you are up against, get a build made for this match, and find out what to work on next.
 
-> **No Overwolf. No ads. No account. No tracking.**
-> No server of its own, no usage data, and it never touches the game process.
+**Deadlock Stats** is a free, open source companion app for Windows and Linux. It needs no Overwolf, has no server of its own and never touches the game process.
 
 [Get the app](https://github.com/deadlock-stats/deadlock-stats#install) · [How privacy works](https://github.com/deadlock-stats/deadlock-stats#privacy) · [Report a bug](https://github.com/deadlock-stats/deadlock-stats/issues/new)
 
